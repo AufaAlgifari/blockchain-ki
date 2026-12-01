@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sertichain-postgres
+    environment:
+      POSTGRES_USER: sertichain
+      POSTGRES_PASSWORD: sertichain_secret
+      POSTGRES_DB: sertichain
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./migrations/001_init.sql:/docker-entrypoint-initdb.d/001_init.sql:ro
+
+volumes:
+  pg_data:

@@ -24,8 +24,8 @@ Implementasi lengkap tugas mata kuliah **Keamanan Informasi** sesuai dokumen `Sp
 | Role | Email | Password |
 |---|---|---|
 | Super Admin | `admin@sertichain.ac.id` | `Admin@SertiChain2026!` |
-| Penerbit (UNSOED) | `issuer@unsoed.ac.id` | `Issuer@SertiChain2026!` |
-| Holder (Aufa) | `aufa@student.unsoed.ac.id` | `Holder@SertiChain2026!` |
+| Penerbit | `issuer@unsoed.ac.id` | `Issuer@SertiChain2026!` |
+| Holder | `aufa@student.unsoed.ac.id` | `Holder@SertiChain2026!` |
 
 ## Menjalankan Secara Lokal
 
